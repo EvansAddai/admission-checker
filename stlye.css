@@ -196,3 +196,13 @@ dialog button:hover {
         padding-bottom: 1rem;
     }
 }
+.credit {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.credit a {
+    color: #0056b3;
+    font-weight: bold;
+}
